@@ -1,0 +1,58 @@
+/* Reset y base */
+body{
+  margin:0;
+  background:black;
+  color:white;
+  font-family:Arial, sans-serif;
+  overflow-x:hidden;
+}
+
+/* canvas del espacio */
+#space{
+  position:fixed;
+  top:0;
+  left:0;
+  z-index:-1;
+}
+
+/* Contenedor principal de la carta */
+#marco{
+  position:relative;
+  max-width:900px;
+  margin:auto;
+  padding:160px 140px;
+  opacity:0;
+  transition:opacity 2s ease;
+  overflow:hidden; /* evita que el texto se salga */
+}
+
+/* Texto de la carta */
+#texto{
+  max-width:600px;
+  margin:auto;
+  text-align: justify;  /* TODOS los párrafos estarán justificados */
+  line-height:1.8;
+  font-size:18px;
+  word-wrap: break-word; /* evita que palabras largas rompan el diseño */
+}
+
+/* Fotos */
+.foto{
+  position:absolute;
+  width:110px;
+  height:110px;
+  object-fit:cover;
+  border-radius:14px;
+  box-shadow:0 0 15px rgba(255,255,255,.25);
+  transition:opacity 1.5s ease;
+}
+
+/* Palabras en forma de corazón */
+.word{
+  position:absolute;
+  color:#0C31F2;
+  font-size:14px;
+  text-shadow:0 0 8px #0C31F2;
+  pointer-events:none;
+  transition:transform 4s ease, opacity 4s ease;
+}
